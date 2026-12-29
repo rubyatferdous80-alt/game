@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Night Run</title>
+<body style="background:#05070c;color:#fff;font:700 20px system-ui;text-align:center;padding-top:40vh"><div id="m">Loading...</div>
+<script>window.__p=[];const N=17;let i=0;
+(function next(){if(i===N){const h=__p.join('');delete window.__p;document.open();document.write(h);document.close();return}
+const t=document.createElement('script');t.charset='utf-8';t.src='part'+String(i+1).padStart(2,'0')+'.js';
+t.onload=()=>{t.remove();i++;document.getElementById('m').textContent='Loading... '+Math.round(i/N*100)+'%';next()};
+t.onerror=()=>document.getElementById('m').textContent='Missing file: '+t.src.split('/').pop();document.body.append(t)})();</script>
